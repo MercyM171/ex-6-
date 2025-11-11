@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.budget-card {
+  background: white;
+  width: 450px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  padding: 30px 40px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.budget-card:hover {
+  transform: translateY(-4px);
+}
+
+h1 {
+  color: #333;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  font-weight: 500;
+  color: #555;
+  margin-top: 25px;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+  font-size: 16px;
+  transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+  border-color: #4e8cff;
+  outline: none;
+}
+
+.percentages {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+label {
+  font-weight: 500;
+  color: #333;
+}
+
+button {
+  background: linear-gradient(135deg, #4e8cff, #6a5af9);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #3d74d8, #5842e6);
+}
+
+.results {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.result-box {
+  background: #f5f7fa;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.result-box h4 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.result-box p {
+  margin-top: 5px;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.rent p { color: #ff5959; }
+.acc p { color: #00b894; }
+.eme p { color: #e67e22; }
+.sav p { color: #0984e3; }
+
+.saved-list { margin-top: 12px; text-align: left; }
+.saved-item { background: #fff; padding: 10px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); margin-bottom: 8px; }
+.muted { color: #777; }
+.small { font-size: 12px; color: #555; margin-top: 6px; }
